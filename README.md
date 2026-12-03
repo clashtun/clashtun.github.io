@@ -1,4 +1,4 @@
-# Clash Tun模式 - 11月26日18.6M/S|免费Shadowrocket节点/SSR节点/Singbox节点/Clash节点/V2ray节点节点推荐，V2ray梯子购买推荐  更新时间 2026-11-26 08:11:40
+# Clash Tun模式 - 12月3日18.4M/S|免费V2ray节点/Shadowrocket节点/Singbox节点/Clash节点/SSR节点节点推荐，V2ray梯子购买推荐  更新时间 2026-12-03 10:24:09
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://clashtun.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://clashtun.github.io/uploads/2026/11/0-20261126.yaml
-- https://clashtun.github.io/uploads/2026/11/1-20261126.yaml
-- https://clashtun.github.io/uploads/2026/11/2-20261126.yaml
-- https://clashtun.github.io/uploads/2026/11/3-20261126.yaml
-- https://clashtun.github.io/uploads/2026/11/4-20261126.yaml
+- https://clashtun.github.io/uploads/2026/12/0-20261203.yaml
+- https://clashtun.github.io/uploads/2026/12/1-20261203.yaml
+- https://clashtun.github.io/uploads/2026/12/2-20261203.yaml
+- https://clashtun.github.io/uploads/2026/12/3-20261203.yaml
+- https://clashtun.github.io/uploads/2026/12/4-20261203.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://clashtun.github.io/uploads/2026/11/0-20261126.txt
-- https://clashtun.github.io/uploads/2026/11/1-20261126.txt
-- https://clashtun.github.io/uploads/2026/11/2-20261126.txt
-- https://clashtun.github.io/uploads/2026/11/3-20261126.txt
-- https://clashtun.github.io/uploads/2026/11/4-20261126.txt
+- https://clashtun.github.io/uploads/2026/12/0-20261203.txt
+- https://clashtun.github.io/uploads/2026/12/1-20261203.txt
+- https://clashtun.github.io/uploads/2026/12/2-20261203.txt
+- https://clashtun.github.io/uploads/2026/12/3-20261203.txt
+- https://clashtun.github.io/uploads/2026/12/4-20261203.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://clashtun.github.io/uploads/2026/11/20261126.json
+- https://clashtun.github.io/uploads/2026/12/20261203.json
 
 ## 更多Clash节点订阅 ：
 
